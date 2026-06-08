@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Rodar Spring Boot Products Java 21",
+      "request": "launch",
+      "mainClass": "br.com.edson.productsdemo.ProductsDemoApplication",
+      "projectName": "springboot-products-java21"
+    }
+  ]
+}

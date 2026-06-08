@@ -1,0 +1,47 @@
+### Home
+GET http://localhost:8080/
+
+### Health simples
+GET http://localhost:8080/health
+
+### Health actuator
+GET http://localhost:8080/actuator/health
+
+### Listar produtos
+GET http://localhost:8080/api/products
+
+### Pesquisar produtos
+GET http://localhost:8080/api/products?search=notebook
+
+### Filtrar por categoria
+GET http://localhost:8080/api/products?category=Eletrônicos
+
+### Buscar por ID
+GET http://localhost:8080/api/products/1
+
+### Criar produto
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{
+  "name": "Produto Novo",
+  "description": "Descrição do produto novo",
+  "price": 199.90,
+  "stock": 15,
+  "category": "Testes"
+}
+
+### Atualizar produto
+PUT http://localhost:8080/api/products/1
+Content-Type: application/json
+
+{
+  "name": "Produto Atualizado",
+  "description": "Descrição atualizada",
+  "price": 299.90,
+  "stock": 20,
+  "category": "Atualizados"
+}
+
+### Deletar produto
+DELETE http://localhost:8080/api/products/1
